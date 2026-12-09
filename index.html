@@ -173,6 +173,28 @@
       border-top: 1px solid var(--line);
       padding-top: 18px;
     }
+    /* Game Shows & Flashcards: card is a container; the title link stretches over the card, the flashcards link sits above it */
+    .card.duo { position: relative; }
+    .card.duo .title-link { text-decoration: none; }
+    .card.duo .title-link::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+    .card.duo .sub-link {
+      position: relative;
+      z-index: 1;
+      font-family: var(--pixel);
+      font-size: 10px;
+      letter-spacing: .08em;
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      padding: 4px 8px;
+      white-space: nowrap;
+    }
+    .card.duo .sub-link:hover, .card.duo .sub-link:focus-visible { background: var(--gold); color: #0b1020; outline: none; }
+    .card.duo:focus-within {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px var(--gold), 0 16px 40px rgba(0,0,0,.35);
+    }
     @media (max-width: 1399px) {
       .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
@@ -273,6 +295,36 @@
             <p>Class video library organized as a tag map.</p>
             <div class="meta"><span class="go">OPEN →</span></div>
           </a>
+        </div>
+      </section>
+
+      <section aria-labelledby="sec-games">
+        <h2 id="sec-games">Game Shows &amp; Flashcards</h2>
+        <div class="grid tight">
+          <div class="card duo">
+            <div class="kicker">LAB 102 · MIDTERM</div>
+            <div class="title-row"><span class="emoji" aria-hidden="true">🚒</span><h3><a class="title-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/lab102.html">FireSpotter Showdown</a></h3></div>
+            <p>STREAM Lab 102 midterm review game show, with flip-to-reveal flashcards.</p>
+            <div class="meta"><a class="sub-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/lab102.html#cards" aria-label="LAB 102 FireSpotter Showdown flashcards">FLASHCARDS →</a><span class="go">GAME →</span></div>
+          </div>
+          <div class="card duo">
+            <div class="kicker">MS STREAM · MIDTERM</div>
+            <div class="title-row"><span class="emoji" aria-hidden="true">👾</span><h3><a class="title-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/ms-stream.html">Pixel Parade Showdown</a></h3></div>
+            <p>Middle School STREAM midterm review game show, with flip-to-reveal flashcards.</p>
+            <div class="meta"><a class="sub-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/ms-stream.html#cards" aria-label="MS STREAM Pixel Parade Showdown flashcards">FLASHCARDS →</a><span class="go">GAME →</span></div>
+          </div>
+          <div class="card duo">
+            <div class="kicker">CS1 · MIDTERM</div>
+            <div class="title-row"><span class="emoji" aria-hidden="true">💻</span><h3><a class="title-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/cs1-cs2.html#cs1">RoboRAMs Code Showdown</a></h3></div>
+            <p>Computer Science I midterm review game show, with flip-to-reveal flashcards.</p>
+            <div class="meta"><a class="sub-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/cs1-cs2.html#cs1/cards" aria-label="CS1 RoboRAMs Code Showdown flashcards">FLASHCARDS →</a><span class="go">GAME →</span></div>
+          </div>
+          <div class="card duo">
+            <div class="kicker">CS2 · MIDTERM</div>
+            <div class="title-row"><span class="emoji" aria-hidden="true">⌨️</span><h3><a class="title-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/cs1-cs2.html#cs2">RoboRAMs Code Showdown</a></h3></div>
+            <p>Computer Science II midterm review game show, with flip-to-reveal flashcards.</p>
+            <div class="meta"><a class="sub-link" href="https://frankbraski.github.io/STREAM-Leaderboards/midterm-gameshows/cs1-cs2.html#cs2/cards" aria-label="CS2 RoboRAMs Code Showdown flashcards">FLASHCARDS →</a><span class="go">GAME →</span></div>
+          </div>
         </div>
       </section>
 
