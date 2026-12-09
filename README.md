@@ -6,7 +6,7 @@ The page groups every live GitHub Pages site plus two school Google Sites:
 
 - **Leaderboards** — the auto-tour and each class or VIP board
 - **MoneyBall** — the standalone scholarships and career-opportunities sign
-- **Classroom Apps** — Workshop Reader, FTC Robot Systems Lab, and StopLight
+- **Classroom Apps** — STREAM Launchpad (AI counselor, built from `launchpad/source/` with `npm run build`), Workshop Reader, FTC Robot Systems Lab, and StopLight
 - **Video Library** — the STREAM video tag map
 - **School Sites** — STREAM Team and RoboRAMS scholarships (Donovan login required)
 
